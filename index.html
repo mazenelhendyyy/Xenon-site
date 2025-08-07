@@ -1,0 +1,116 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Xenon - سماعات و شواحن و اكسسوارات موبايل</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #000;
+      color: #d0f0ff;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px;
+      background-color: #111;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+    }
+    .logo img {
+      height: 60px;
+      margin-right: 15px;
+    }
+    nav a {
+      color: #d0f0ff;
+      margin-left: 20px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #00ffcc;
+    }
+    .hero {
+      text-align: center;
+      padding: 80px 20px;
+      background: linear-gradient(135deg, #001f1f, #001f33);
+    }
+    .hero h1 {
+      font-size: 3em;
+      margin-bottom: 20px;
+    }
+    .hero p {
+      font-size: 1.2em;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      padding: 40px;
+    }
+    .product {
+      background-color: #111;
+      padding: 20px;
+      border-radius: 12px;
+      text-align: center;
+      transition: 0.3s;
+    }
+    .product:hover {
+      background-color: #222;
+    }
+    .product img {
+      width: 100px;
+      height: 100px;
+      object-fit: contain;
+      margin-bottom: 15px;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #111;
+      font-size: 0.9em;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="logo.png" alt="Xenon Logo">
+      <h2>XENON</h2>
+    </div>
+    <nav>
+      <a href="#">الرئيسية</a>
+      <a href="#">المنتجات</a>
+      <a href="#">تواصل معنا</a>
+    </nav>
+  </header>  <section class="hero">
+    <h1>اكسسوارات موبايل من الآخر</h1>
+    <p>سماعات، شواحن، كابلات، كل اللي محتاجه لموبايلك هتلاقيه عندنا بجودة عالية وسعر حنين</p>
+  </section>  <section class="products">
+    <div class="product">
+      <img src="earphones.png" alt="سماعات">
+      <h3>سماعات بلوتوث</h3>
+      <p>صوت نضيف، بطارية تعيش، ستايل عصري</p>
+    </div>
+    <div class="product">
+      <img src="charger.png" alt="شاحن">
+      <h3>شواحن سريعة</h3>
+      <p>كفاية شحن بطيء، جرّب شاحن XENON السريع</p>
+    </div>
+    <div class="product">
+      <img src="cable.png" alt="كابل">
+      <h3>كابلات قوية</h3>
+      <p>متينة، آمنة، ومتوافقة مع كل الأجهزة</p>
+    </div>
+  </section>  <footer>
+    &copy; 2025 XENON. كل الحقوق محفوظة.
+  </footer>
+</body>
+</html>
